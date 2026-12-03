@@ -122,3 +122,27 @@ summary { cursor: pointer; color: var(--accent); }
   font: bold 7px Arial, sans-serif;
   text-anchor: middle;
 }
+
+/* 1: calm titles */
+h3 a { color: var(--text); text-decoration: none; }
+h3 a:hover { color: var(--accent); text-decoration: underline; }
+.tag {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 6px;
+  font: 11px/1.7 Arial, sans-serif;
+  letter-spacing: 0.5px;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  vertical-align: 2px;
+}
+
+/* 2: centred section headings */
+h2 { text-align: center; }
+
+/* 5: status note */
+.status { margin: 4px 0 0; font-size: 0.9rem; font-style: italic; color: #6b6e62; }
+
+/* 6: no line break inside the institute name on wider screens */
+@media (min-width: 600px) { .keep { white-space: nowrap; } }
