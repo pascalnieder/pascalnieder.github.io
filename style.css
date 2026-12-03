@@ -63,3 +63,23 @@ h3 { margin: 24px 0 4px; font-size: 1.05rem; line-height: 1.4; }
 .meta { margin: 0 0 6px; }
 summary { cursor: pointer; color: var(--accent); }
 #contact { text-align: center; }
+
+.icons { display: flex; justify-content: center; gap: 28px; }
+.icons a { padding: 6px; }
+.icons a:hover { opacity: 0.65; }
+.icons svg {
+  display: block;
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.icons text {
+  fill: currentColor;
+  stroke: none;
+  font: bold 7px Arial, sans-serif;
+  text-anchor: middle;
+}
