@@ -64,9 +64,48 @@ h3 { margin: 24px 0 4px; font-size: 1.05rem; line-height: 1.4; }
 summary { cursor: pointer; color: var(--accent); }
 #contact { text-align: center; }
 
-.icons { display: flex; justify-content: center; gap: 28px; }
-.icons a { padding: 6px; }
-.icons a:hover { opacity: 0.65; }
+.icons { position: relative; display: flex; justify-content: center; gap: 16px; margin-top: 20px; }
+.icon {
+  padding: 10px;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.icon:hover, .icon[aria-expanded="true"] { background: var(--line); }
+
+/* pop-up above the icons */
+.email-box {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  box-sizing: border-box;
+  width: 290px;
+  padding: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(37, 39, 32, 0.12);
+}
+.email-box[hidden] { display: none; }
+.email-box input, .email-box button {
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+.email-box input { width: 100%; box-sizing: border-box; background: #fff; }
+.email-box button { color: var(--bg); background: var(--accent); border-color: var(--accent); cursor: pointer; }
+.email-box a { font-size: 0.95rem; }
 .icons svg {
   display: block;
   width: 34px;
